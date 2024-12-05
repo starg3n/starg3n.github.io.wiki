@@ -37,4 +37,4 @@
   - just keep the repo name
   - or fork the latest version of bitburner
 
-once you've finished this section, continue onto setting up the [repo pages](https://github.com/starg3n/starg3n.github.io/wiki/Forking:-Github-Pages)
+once you've finished forking all these repos, continue onto setting up the [repo pages](https://github.com/starg3n/starg3n.github.io/wiki/Forking:-Github-Pages)
