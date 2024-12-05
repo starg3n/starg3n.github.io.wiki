@@ -17,7 +17,7 @@
 - getting help
 
 ## starting
-you can start by reading the [full fork]() page
+you can start by reading the [full fork](https://github.com/starg3n/starg3n.github.io/wiki/Forking:-Full-Fork-Guide) page
 
 ### help
 if you need any help with starg3n, you can open an issue on the starg3n repo, or contact _appakling_ on discord.
