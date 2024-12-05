@@ -1,4 +1,13 @@
-
+```
+      _                      _____        
+     | |                    |____ |       
+ ___ | |_  __ _  _ __  __ _     / / _ __  
+/ __|| __|/ _` || '__|/ _` |    \ \| '_ \ 
+\__ \| |_| (_| || |  | (_| |.___/ /| | | |
+|___/ \__|\__,_||_|   \__, |\____/ |_| |_|
+                       __/ |              
+                      |___/   gamesite
+```
 
 ## projects lis
 all of these projects can be forked, downloaded, and copied to your own project.
@@ -32,4 +41,4 @@ make sure you uncheck "fork main branch only" when forking these projects
 
 there are a lot more of these, you just have to look for them.
 
-if you've found your games, move onto the [Building Your Site]() section.
+if you've found your games, move onto the [Building Your Site](https://github.com/starg3n/starg3n.github.io/wiki/Game-Sites:-Building) section.
