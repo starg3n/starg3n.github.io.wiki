@@ -18,4 +18,4 @@ this wiki has documentation on everything related to starg3n, as to help new use
 
 [Gamesite Tutorial](https://github.com/starg3n/starg3n.github.io/wiki/Game-Sites:-The-Making-Of)
 
-[contributing guide]() <NOT DONE YET>
+[contributing guide]() NOT DONE YET
