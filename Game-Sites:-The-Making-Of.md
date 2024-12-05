@@ -13,4 +13,4 @@
 github, being a platform anyone can use and make their own projects, will result in a lot of cool stuff, and a lot of the same, boring stuff. github has a tool called github pages that lets anyone host a static site. using this, we can use a lot of cool things to make an unblocked game site. this wiki section will guide you through making a site like these, but with cooler, open source projects.
 
 ## starting out
-start learning by going to the [Projects]() page.
+start learning by going to the [Projects](https://github.com/starg3n/starg3n.github.io/wiki/Game-Sites:-Projects-to-Use) page.
