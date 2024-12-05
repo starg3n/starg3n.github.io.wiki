@@ -2,3 +2,7 @@
 [Home](https://github.com/starg3n/starg3n.github.io/wiki)
 
 [Forking](https://github.com/starg3n/starg3n.github.io/wiki/Forking:-Intro)
+
+[Contributing](https://github.com/starg3n/starg3n.github.io/wiki/Contributing:-How-To)
+
+[Gamesite Tutorial](https://github.com/starg3n/starg3n.github.io/wiki/Game-Sites:-The-Making-Of)
