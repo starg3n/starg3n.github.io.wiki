@@ -44,10 +44,15 @@
   - under the _Website_ section, check **and uncheck** the box marked _Use your Github Pages website_
   - change the url to say _yourname.github.io/ps1/PlayStation.htm_
 
-### setting up homepage links
+### setting up return links
+certain games have links that return you back to starg3n. these are as follows:
+- ds
+- gba
+- hl1
+go into these repos and search for this line of code
+```
+ <a href="https://starg3n.github.io"><img src="/data/favicon.ico"></img></a>
+```
+replace the starg3n url with your new url.
 
-  - open _index.html_ on the root of the repo.
-  - there is a large list of links with a comment marked **CHANGE THESE LINKS** above it.
-  - change the urls to your new urls.
-  - save
-  - wait for the update to push to the github page
+once you've set up the websites, continue onto the [Hompage Customization](https://github.com/starg3n/starg3n.github.io/wiki/Forking:-Homepage-Customization) setting
