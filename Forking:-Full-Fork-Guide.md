@@ -37,4 +37,7 @@
   - just keep the repo name
   - or fork the latest version of bitburner
 
+### [asteroids](https://github.com/starg3n/asteroids)
+  - just keep the repo name
+
 once you've finished forking all these repos, continue onto setting up the [repo pages](https://github.com/starg3n/starg3n.github.io/wiki/Forking:-Github-Pages)
