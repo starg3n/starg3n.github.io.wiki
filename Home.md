@@ -23,3 +23,5 @@ this wiki has documentation on everything related to starg3n, as to help new use
 ## Starg3n Games Related Section
 
 [Flash](https://github.com/starg3n/starg3n.github.io/wiki/Starg3n:-Flash)
+
+[DS](https://github.com/starg3n/starg3n.github.io/wiki/Starg3n:-DS)
