@@ -25,3 +25,5 @@ this wiki has documentation on everything related to starg3n, as to help new use
 [Flash](https://github.com/starg3n/starg3n.github.io/wiki/Starg3n:-Flash)
 
 [DS](https://github.com/starg3n/starg3n.github.io/wiki/Starg3n:-DS)
+
+[Ps1](https://github.com/starg3n/starg3n.github.io/wiki/Starg3n:-Ps1)
