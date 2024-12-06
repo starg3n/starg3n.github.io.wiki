@@ -6,3 +6,5 @@
 [Contributing](https://github.com/starg3n/starg3n.github.io/wiki/Contributing:-How-To)
 
 [Gamesite Tutorial](https://github.com/starg3n/starg3n.github.io/wiki/Game-Sites:-The-Making-Of)
+
+[Flash Docs](https://github.com/starg3n/starg3n.github.io/wiki/Starg3n:-Flash)
