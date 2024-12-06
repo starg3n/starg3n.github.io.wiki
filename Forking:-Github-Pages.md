@@ -11,7 +11,7 @@
 
 ## setting up the repos
 
-### for homepage, gba, sandboxels, ds, hl1, and bitburner:
+### for homepage, gba, sandboxels, ds, hl1, asteroids, and bitburner:
  - go into the repo settings
  - on the left sidebar, select the _Pages_ tab
  - under the _Branch_ portion of the page, select _Main_ from the first box
