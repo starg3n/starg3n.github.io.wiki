@@ -10,3 +10,5 @@
 [Flash Docs](https://github.com/starg3n/starg3n.github.io/wiki/Starg3n:-Flash)
 
 [DS Docs](https://github.com/starg3n/starg3n.github.io/wiki/Starg3n:-DS)
+
+[Ps1 Docs](https://github.com/starg3n/starg3n.github.io/wiki/Starg3n:-Ps1)
