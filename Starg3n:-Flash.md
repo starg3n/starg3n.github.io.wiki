@@ -21,18 +21,23 @@ these types files can be found on the [Internet Archive](https://archive.org/), 
 a few quick roms you can grab from this site are located [here](https://github.com/starg3n/starg3n.github.io/tree/main/flash/swfs). \
 In order, they are:
 
-# []()
+# - [Fireboy and Watergirl](https://github.com/starg3n/starg3n.github.io/blob/main/flash/swfs/FBWG.swf)
 
-# []()
+# - [World's Hardest Game](https://github.com/starg3n/starg3n.github.io/blob/main/flash/swfs/WHD.swf)
 
-# []()
+# - [Alien Hominid](https://github.com/starg3n/starg3n.github.io/blob/main/flash/swfs/alien_hominid.swf)
 
-# []()
+# - [Bloons Tower Defense 5](https://github.com/starg3n/starg3n.github.io/blob/main/flash/swfs/btd5.swf)
 
-# []()
+# - [Duck Life](https://github.com/starg3n/starg3n.github.io/blob/main/flash/swfs/ducklife.swf)
 
-# []()
+# - [Fly Guy](https://github.com/starg3n/starg3n.github.io/blob/main/flash/swfs/flyguy.swf)
 
-# []()
+# - [Marvin Spectrum](https://github.com/starg3n/starg3n.github.io/blob/main/flash/swfs/marvin_spectrum.swf)
 
-# []()
+# - [Papa's Pizzaria](https://github.com/starg3n/starg3n.github.io/blob/main/flash/swfs/papapizza.swf)
+
+# - [The Binding Of Isaac](https://github.com/starg3n/starg3n.github.io/blob/main/flash/swfs/tboi.swf)
+
+**to download, click _"view raw"_.**
+
