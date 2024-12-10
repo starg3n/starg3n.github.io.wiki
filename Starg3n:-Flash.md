@@ -18,4 +18,21 @@ these types files can be found on the [Internet Archive](https://archive.org/), 
 > You may have to find a diffrent source for flash roms.
 
 ## quick roms
-a few quick roms you can grab from Google Drive are [Bloons Tower Defense 5](https://drive.google.com/file/d/162eoopqEaMu-xML0Cxebig3w-wNm2vEQ/view?usp=sharing) and [The Binding of Isaac](https://drive.google.com/file/d/1Bi5-R5aiTRyD8PtZheHpQxiekJptMpBV/view?usp=sharing).
+a few quick roms you can grab from this site are located [here](https://github.com/starg3n/starg3n.github.io/tree/main/flash/swfs). \
+In order, they are:
+
+# []()
+
+# []()
+
+# []()
+
+# []()
+
+# []()
+
+# []()
+
+# []()
+
+# []()
