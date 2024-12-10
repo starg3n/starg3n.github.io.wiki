@@ -18,7 +18,8 @@ these types files can be found on the [Internet Archive](https://archive.org/), 
 > You may have to find a diffrent source for flash roms.
 
 ## quick roms
-a few quick roms you can grab from this site are located [here](https://github.com/starg3n/starg3n.github.io/tree/main/flash/swfs). **and can be downloaded by clicking _view raw_** \
+a few quick roms you can grab from this site are located [here](https://github.com/starg3n/starg3n.github.io/tree/main/flash/swfs), \
+ **and can be downloaded by clicking _view raw_** \
 In order, they are:
 
 ## - [Fireboy and Watergirl](https://github.com/starg3n/starg3n.github.io/blob/main/flash/swfs/FBWG.swf)
