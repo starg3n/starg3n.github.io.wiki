@@ -29,6 +29,9 @@
 ### [hl1](https://github.com/starg3n/hl1)
   - just keep the repo name
 
+### [yume nikki](https://github.com/starg3n/yumenikki)
+  - just keep the repo name
+
 ### [rugg rouge](https://github.com/starg3n/rr)
   - just keep the repo name
   - make sure you **uncheck** the "_fork main branch only_" button when forking
