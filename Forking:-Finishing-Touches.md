@@ -1,3 +1,6 @@
+
+# THIS GUIDE IS USELESS AS OF 1/6/25
+# EVERYTHING HERE IS NOT USEFUL AS YOU CAN JUST FORK THE MAIN REPO
 ```
       _                      _____        
      | |                    |____ |       
