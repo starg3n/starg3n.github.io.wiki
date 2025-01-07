@@ -14,7 +14,6 @@
 this wiki has documentation on everything related to starg3n, as to help new users fork, customize, add things, contribute, and more.
 
 ## Utility Sections
-[forking guide](https://github.com/starg3n/starg3n.github.io/wiki/Forking:-Intro)
 
 [gamesite like starg3n tutorial](https://github.com/starg3n/starg3n.github.io/wiki/Game-Sites:-The-Making-Of)
 
