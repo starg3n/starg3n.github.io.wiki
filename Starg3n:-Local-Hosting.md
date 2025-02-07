@@ -42,9 +42,6 @@ This should open starg3n to ```https://localhost8080```. Github Codespace should
 # http-server Method
 
 ```
-npm install -g http-server
-```
-```
-http-server
+npm install -g http-server && http-server
 ```
 This should open starg3n to ```https://localhost8080```. Github Codespace should prompt you to open up the port in your browser.
