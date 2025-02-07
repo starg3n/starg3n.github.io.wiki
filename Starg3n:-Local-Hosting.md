@@ -17,7 +17,7 @@ You do need to have a Github account to do this.
 - Fork the project
 - Open it in a codespace
 
-# Running the Codespace
+# Npm Method (Easy)
 Once everything has loaded, open the terminal and run
 ```
 npm start
@@ -36,5 +36,15 @@ options.index is now deprecreated please use options.template.index instead.
 * Static server successfully started.
 * Serving files at: http://localhost:8080
 * Press Ctrl+C to shutdown
+```
+This should open starg3n to ```https://localhost8080```. Github Codespace should prompt you to open up the port in your browser.
+
+# http-server Method
+
+```
+npm install -g http-server
+```
+```
+http-server
 ```
 This should open starg3n to ```https://localhost8080```. Github Codespace should prompt you to open up the port in your browser.
